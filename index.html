@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avatar Studio - Create Your Character</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Avatar Studio</h1>
+            <div class="header-controls">
+                <!-- Gender Selection -->
+                <div class="gender-selector">
+                    <button class="gender-btn active" id="maleBtn" data-gender="male">👦 Boy</button>
+                    <button class="gender-btn" id="femaleBtn" data-gender="female">👧 Girl</button>
+                </div>
+                
+                <div class="toggle-group">
+                    <span class="toggle-label">🔊 Sound</span>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="soundToggle">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+                <div class="toggle-group">
+                    <span class="toggle-label">🌙 Dark</span>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="themeToggle">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Character Preview -->
+            <section class="preview-section">
+                <h2>Your Avatar</h2>
+                <div class="character-container" id="characterContainer">
+                    <!-- Layers will be inserted here dynamically -->
+                </div>
+                <div class="action-buttons">
+                    <button class="btn" id="randomizeBtn">🎲 Randomize</button>
+                    <button class="btn btn-secondary" id="resetBtn">↺ Reset</button>
+                    <button class="btn btn-tertiary" id="downloadBtn">⬇ Download</button>
+                </div>
+            </section>
+
+            <!-- Customization Panel -->
+            <aside class="customization-panel">
+                <h2>Customize</h2>
+                
+                <!-- Hair Category -->
+                <div class="category">
+                    <div class="category-title">
+                        <span class="category-icon">💇</span>
+                        <h3>Hair</h3>
+                    </div>
+                    <div class="options-grid" id="hairOptions"></div>
+                </div>
+
+                <!-- Outfit Category -->
+                <div class="category">
+                    <div class="category-title">
+                        <span class="category-icon">👕</span>
+                        <h3>Outfit</h3>
+                    </div>
+                    <div class="options-grid" id="outfitOptions"></div>
+                </div>
+
+                <!-- Accessories Category -->
+                <div class="category">
+                    <div class="category-title">
+                        <span class="category-icon">👓</span>
+                        <h3>Accessories</h3>
+                    </div>
+                    <div class="options-grid" id="accessoryOptions"></div>
+                </div>
+
+                <!-- Background Category -->
+                <div class="category">
+                    <div class="category-title">
+                        <span class="category-icon">🎨</span>
+                        <h3>Background</h3>
+                    </div>
+                    <div class="options-grid" id="backgroundOptions"></div>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <!-- Hidden Canvas for Download -->
+    <canvas id="downloadCanvas" width="800" height="800"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
